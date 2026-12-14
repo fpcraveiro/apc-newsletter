@@ -6,7 +6,7 @@
 <!-- EM PREPARAÇÃO: apagar a linha seguinte no dia do lançamento -->
 <meta name="robots" content="noindex, nofollow">
 <title>Newsletter ASHRAE Portugal Chapter · N.º 04 · Dezembro 2026</title>
-<meta name="description" content="Newsletter do ASHRAE Portugal Chapter, N.º 04, dezembro de 2026: mensagem do Presidente, World Ventilation Day, Student Branch do Porto, agenda, programa DL da Region XIV, Vision 2035 e patrocinadores.">
+<meta name="description" content="Newsletter do ASHRAE Portugal Chapter, N.º 04, dezembro de 2026: mensagem do Presidente, World Ventilation Day, Student Branch do Porto, agenda, programa DL da Region XIV, Visão 2035 e patrocinadores.">
 <meta property="og:title" content="Newsletter ASHRAE Portugal Chapter · Dezembro 2026">
 <meta property="og:description" content="Mensagem do Presidente, World Ventilation Day e a agenda do início de 2027.">
 <meta property="og:type" content="article">
@@ -62,6 +62,11 @@
   .photo{border-radius:var(--radius);overflow:hidden;background:var(--sky-2)}
   .photo img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
   .cap{font-size:13px;color:var(--muted);margin-top:8px}
+  /* Texto a correr à volta da fotografia (sem vazio por baixo da imagem) */
+  .flow::after{content:"";display:block;clear:both}
+  .flow .fig{width:46%;margin:6px 0 18px 40px;float:right}
+  .flow .fig.left{float:left;margin:6px 40px 18px 0}
+  .flow .motto{display:flow-root}
   .btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:14px;padding:13px 26px;border-radius:999px}
   .btn:hover{background:var(--blue-dark)}
   .btn.green{background:var(--green)}
@@ -115,12 +120,12 @@
   .note{margin:24px 0 0;padding:14px 18px;background:#fff;border-left:4px solid var(--green);border-radius:8px;font-size:16px}
 
   /* 6. Society news */
-  .areas{list-style:none;margin:6px 0 18px;padding:0;counter-reset:a}
-  .areas li{counter-increment:a;display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
-  .areas li::before{content:counter(a,decimal-leading-zero);font-weight:700;color:var(--cyan);min-width:28px}
-  .areas li span{display:block;font-size:14px;color:var(--muted);font-style:italic}
-  .v35{display:flex;align-items:center;justify-content:center;background:#fff;border-radius:var(--radius);padding:24px;border:1px solid var(--line)}
-  .v35 img{width:100%;max-width:440px;height:auto}
+  .areas{list-style:none;margin:22px 0 26px;padding:0;counter-reset:a;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+  .areas li{counter-increment:a;background:#fff;border:1px solid var(--line);border-top:4px solid var(--cyan);border-radius:var(--radius);padding:16px 16px 18px;font-weight:700;color:var(--blue);line-height:1.35;font-size:16px}
+  .areas li:nth-child(even){border-top-color:var(--green)}
+  .areas li::before{content:counter(a,decimal-leading-zero);display:block;font-size:30px;line-height:1;color:var(--cyan);margin-bottom:10px}
+  .areas li:nth-child(even)::before{color:var(--green)}
+  .narrow{max-width:820px}
 
   /* 7. Patrocinadores */
   .logos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:8px 0 34px}
@@ -149,6 +154,7 @@
     .side{position:static}
     .side img.pp{max-width:220px}
     .events,.lecturers{grid-template-columns:1fr 1fr}
+    .areas{grid-template-columns:repeat(3,1fr)}
   }
   @media (max-width:820px){
     body{font-size:16px}
@@ -158,6 +164,7 @@
     .hero h1{font-size:44px}
     h2{font-size:32px}
     .two,.thanks{grid-template-columns:1fr}
+    .flow .fig,.flow .fig.left{float:none;width:100%;margin:0 0 20px}
   }
   @media (max-width:600px){
     .hero h1{font-size:38px}
@@ -165,6 +172,7 @@
     section{padding:44px 0}
     .events,.lecturers{grid-template-columns:1fr}
     .logos{grid-template-columns:1fr 1fr}
+    .areas{grid-template-columns:1fr 1fr}
     .stat{gap:8px;padding:12px 6px}
     .stat b{font-size:28px}
     .stat span{font-size:10px;letter-spacing:.08em}
@@ -192,7 +200,7 @@
     <a href="#student-branch"><b>03</b>Student Branch</a>
     <a href="#agenda"><b>04</b>Agenda</a>
     <a href="#region-xiv"><b>05</b>Region XIV em ação</a>
-    <a href="#society-news"><b>06</b>ASHRAE Society news</a>
+    <a href="#society-news"><b>06</b>Notícias da ASHRAE</a>
     <a href="#patrocinadores"><b>07</b>Patrocinadores</a>
   </div>
 </nav>
@@ -229,7 +237,7 @@
           <li><a href="#student-branch"><b>03</b>A engenharia para além da sala de aula</a></li>
           <li><a href="#agenda"><b>04</b>Reserve na agenda</a></li>
           <li><a href="#region-xiv"><b>05</b>ASHRAE Region XIV em ação</a></li>
-          <li><a href="#society-news"><b>06</b>ASHRAE Society news</a></li>
+          <li><a href="#society-news"><b>06</b>Notícias da ASHRAE</a></li>
           <li><a href="#patrocinadores"><b>07</b>Patrocinadores</a></li>
         </ol>
         <div class="contact">
@@ -249,8 +257,8 @@
     <h2>World Ventilation Day.</h2>
     <p class="sub">Onde a saúde, a energia e a engenharia se encontram.</p>
     <div class="tri" aria-hidden="true"><i></i><i></i><i></i></div>
-    <div class="two">
-      <div>
+    <div class="flow">
+      <figure class="fig"><div class="photo"><img src="img/world-ventilation-day.jpg" width="600" height="400" alt="Conferência World Ventilation Day 2026, no SANA Malhoa Hotel, em Lisboa" loading="lazy"></div><p class="cap">Lisboa, 12 de novembro de 2026.</p></figure>
         <p>No passado dia 12 de novembro, o SANA Malhoa Hotel, em Lisboa, acolheu a conferência internacional «World Ventilation Day and the Effective Integration between Indoor Air Quality and Energy Efficiency in Buildings», promovida no âmbito das celebrações do Dia Mundial da Ventilação.</p>
         <p>A iniciativa, que contou com a colaboração do ASHRAE Portugal Chapter, da APIRAC e da Especialização em Climatização e Refrigeração da Ordem dos Engenheiros, reuniu especialistas nacionais e internacionais, profissionais do setor e representantes de diferentes instituições.</p>
         <p>Ao longo do dia, foram abordados os desafios associados à integração da qualidade do ar interior e da eficiência energética nos edifícios, destacando o papel fundamental da ventilação na saúde, no conforto e na sustentabilidade do ambiente construído.</p>
@@ -258,11 +266,6 @@
         <p>Esta iniciativa reforça o compromisso do ASHRAE Portugal Chapter com a divulgação do conhecimento técnico e científico, a cooperação institucional e a promoção de boas práticas no setor da climatização e ventilação.</p>
         <p>Agradecemos a todos os oradores, participantes, parceiros e patrocinadores que contribuíram para o sucesso deste evento.</p>
         <p class="motto">Porque respirar ar de qualidade não deve ser um privilégio, mas uma prioridade.</p>
-      </div>
-      <div>
-        <div class="photo"><img src="img/world-ventilation-day.jpg" width="600" height="400" alt="Conferência World Ventilation Day 2026, no SANA Malhoa Hotel, em Lisboa" loading="lazy"></div>
-        <p class="cap">Lisboa, 12 de novembro de 2026.</p>
-      </div>
     </div>
   </div>
 </section>
@@ -275,18 +278,13 @@
     <h2>A engenharia para além da sala de aula.</h2>
     <p class="sub">Student Branch do Porto promove visita técnica ao Aeroporto Francisco Sá Carneiro.</p>
     <div class="tri" aria-hidden="true"><i></i><i></i><i></i></div>
-    <div class="two">
-      <div>
-        <div class="photo"><img src="img/porto-airport-visit-photo.jpg" width="900" height="600" alt="Estudantes do ASHRAE Student Branch do Porto, com coletes refletores, na visita técnica ao Aeroporto Francisco Sá Carneiro" loading="lazy"></div>
-        <p class="cap">Porto, 26 de novembro de 2026.</p>
-      </div>
-      <div>
+    <div class="flow">
+      <figure class="fig left"><div class="photo"><img src="img/porto-airport-visit-photo.jpg" width="900" height="600" alt="Estudantes do ASHRAE Student Branch do Porto, com coletes refletores, na visita técnica ao Aeroporto Francisco Sá Carneiro" loading="lazy"></div><p class="cap">Porto, 26 de novembro de 2026.</p></figure>
         <p>No passado dia 26 de novembro, o ASHRAE Student Branch do Porto realizou uma visita técnica ao Aeroporto Francisco Sá Carneiro, proporcionando aos estudantes uma oportunidade de aproximação à realidade profissional da engenharia.</p>
         <p>A visita permitiu estabelecer uma ligação entre os conhecimentos adquiridos em contexto académico e os desafios técnicos associados à operação de uma infraestrutura aeroportuária de elevada complexidade.</p>
         <p>Esta iniciativa enquadra-se na missão da ASHRAE de promover a formação e o desenvolvimento das novas gerações de engenheiros, incentivando a partilha de conhecimento, a aprendizagem em contexto real e a aproximação entre a academia e a indústria.</p>
         <p>O ASHRAE Portugal Chapter felicita o Student Branch do Porto pela iniciativa e agradece à equipa do Aeroporto Francisco Sá Carneiro pela disponibilidade e acolhimento.</p>
         <p class="motto">Formar hoje os engenheiros de amanhã.</p>
-      </div>
     </div>
   </div>
 </section>
@@ -301,9 +299,10 @@
     <div class="events">
       <div class="ev"><div class="d">12<small>jan</small></div><div class="k">ASHRAE Distinguished Lecturer · online</div><div class="n">Doug Cochrane</div><div class="t">Heat Pumps – Industrial Refrigeration &amp; HVAC</div><div class="w">17:00 (hora de Lisboa)</div><a href="https://www.ashraeregionxiv.org/event/heat-pumps-industrial-refrigeration-hvac/" target="_blank" rel="noopener">+ info →</a></div>
       <div class="ev"><div class="d">18<small>fev</small></div><div class="k">ASHRAE Distinguished Lecturer · online</div><div class="n">Mick Schwedler</div><div class="t">High Performance Chilled Water Systems</div><div class="w">17:00 (hora de Lisboa)</div><a href="https://www.ashraeregionxiv.org/event/high-performance-chilled-water-systems/" target="_blank" rel="noopener">+ info →</a></div>
-      <div class="ev ch"><div class="d">25 e 26<small>fev</small></div><div class="k">Skillsafe EU · presencial</div><div class="n">Miranda Groot Zwaaftink</div><div class="t">Sessões Skillsafe EU no Porto (25/02) e em Lisboa (26/02)</div><div class="w">18:00 · Porto: <span class="todo">[local a confirmar]</span> · Lisboa: Ordem dos Engenheiros</div><a href="#agenda"><span class="todo">[+ info: link a definir]</span></a></div>
+      <div class="ev ch"><div class="d">25 e 26<small>fev</small></div><div class="k">Skillsafe EU · presencial</div><div class="n">Miranda Groot Zwaaftink</div><div class="t">Sessões Skillsafe EU no Porto (25/02) e em Lisboa (26/02)</div><div class="w">18:00 · Porto: local a confirmar · Lisboa: Ordem dos Engenheiros</div><a href="https://sites.google.com/view/ashraeportugalchapter/home/chapter-activities" target="_blank" rel="noopener">+ info →</a></div>
       <div class="ev"><div class="d">11<small>mar</small></div><div class="k">ASHRAE Distinguished Lecturer · online</div><div class="n">Bill McQuade</div><div class="t">Thermal Comfort</div><div class="w">17:00 (hora de Lisboa)</div><a href="https://www.ashraeregionxiv.org/event/thermal-comfort-by-bill-mcquade/" target="_blank" rel="noopener">+ info →</a></div>
       <div class="ev"><div class="d">22<small>abr</small></div><div class="k">ASHRAE Distinguished Lecturer · online</div><div class="n">Brian Hafendorfer</div><div class="t">Refrigeration Systems vs Mechanical Systems: What’s the Difference?</div><div class="w">17:00 (hora de Lisboa)</div><a href="https://www.ashraeregionxiv.org/event/refrigeration-systems-vs-mechanical-systems-whats-the-difference/" target="_blank" rel="noopener">+ info →</a></div>
+      <div class="ev ch"><div class="d">30<small>abr</small></div><div class="k">Porto Student Branch · ASHRAE HERO</div><div class="n">Sarah Maston</div><div class="t">A Presidente da ASHRAE visita o Porto Student Branch</div><div class="w">FEUP, Porto</div><a href="https://sites.google.com/view/ashraeportugalchapter/home/chapter-activities" target="_blank" rel="noopener">+ info →</a></div>
     </div>
     <p class="legend"><i style="background:var(--blue)"></i>ASHRAE Region XIV (online) <i style="background:var(--green)"></i>ASHRAE Portugal Chapter</p>
   </div>
@@ -342,32 +341,31 @@
   </div>
 </section>
 
-<!-- 06 SOCIETY NEWS ======================================================= -->
+<!-- 06 NOTÍCIAS DA ASHRAE ============================================== -->
 <section id="society-news" class="alt">
   <div class="wrap">
     <p class="eyebrow">Portugal Chapter · Inovação &amp; participação</p>
     <p class="label">Visão · Estratégia · Futuro</p>
-    <h2>ASHRAE Society news.</h2>
+    <h2>Notícias da ASHRAE.</h2>
     <p class="sub">Uma visão global para os desafios do futuro.</p>
     <div class="tri" aria-hidden="true"><i></i><i></i><i></i></div>
-    <div class="two">
-      <div>
-        <h3>A engenharia de amanhã.</h3>
-        <p>Como será o ambiente construído em 2035? E qual será o papel da engenharia na sua transformação?</p>
-        <p>A ASHRAE Vision 2035 estabelece uma visão de longo prazo para a organização, orientando os seus planos estratégicos e contribuindo para a concretização da sua missão. Esta visão assenta em cinco áreas fundamentais:</p>
-        <ol class="areas">
-          <li><div>Desenvolvimento regenerativo<span>Regenerative Development</span></div></li>
-          <li><div>Conceção centrada nas pessoas e na equidade<span>Human-Centered and Equitable Design</span></div></li>
-          <li><div>Ciclo de vida inteligente dos edifícios<span>Intelligent Building Lifecycle</span></div></li>
-          <li><div>Ambiente construído de baixo carbono e circular<span>Low Carbon and Circular Built Environments</span></div></li>
-          <li><div>Ambientes personalizados e resilientes<span>Personalized and Resilient Environments</span></div></li>
-        </ol>
-        <p>Estes cinco eixos convidam-nos a refletir sobre o futuro da engenharia e sobre a nossa responsabilidade enquanto profissionais na transformação do ambiente construído.</p>
-        <p>O ASHRAE Portugal Chapter convida todos os seus membros a conhecerem esta visão e a refletirem sobre o seu contributo para a construção desse futuro.</p>
-        <p class="motto">O futuro do ambiente construído começa hoje.</p>
-        <a class="btn" href="https://www.ashrae.org/about/mission-and-vision/vision-2035" target="_blank" rel="noopener">Conhecer a Vision 2035</a>
-      </div>
-      <a class="v35" href="https://www.ashrae.org/about/mission-and-vision/vision-2035" target="_blank" rel="noopener"><img src="img/vision-2035-circulo-v2.png" width="600" height="600" alt="ASHRAE Vision 2035: as cinco áreas fundamentais" loading="lazy"></a>
+    <h3>A engenharia de amanhã.</h3>
+    <div class="narrow">
+      <p>Como será o ambiente construído em 2035? E qual será o papel da engenharia na sua transformação?</p>
+      <p>A Visão 2035 da ASHRAE estabelece uma visão de longo prazo para a organização, orientando os seus planos estratégicos e contribuindo para a concretização da sua missão. Esta visão assenta em cinco áreas fundamentais:</p>
+    </div>
+    <ol class="areas">
+      <li>Desenvolvimento regenerativo</li>
+      <li>Conceção centrada nas pessoas e na equidade</li>
+      <li>Ciclo de vida inteligente dos edifícios</li>
+      <li>Ambiente construído de baixo carbono e circular</li>
+      <li>Ambientes personalizados e resilientes</li>
+    </ol>
+    <div class="narrow">
+      <p>Estes cinco eixos convidam-nos a refletir sobre o futuro da engenharia e sobre a nossa responsabilidade enquanto profissionais na transformação do ambiente construído.</p>
+      <p>O ASHRAE Portugal Chapter convida todos os seus membros a conhecerem esta visão e a refletirem sobre o seu contributo para a construção desse futuro.</p>
+      <p class="motto">O futuro do ambiente construído começa hoje.</p>
+      <a class="btn" href="https://www.ashrae.org/about/mission-and-vision/vision-2035" target="_blank" rel="noopener">Conhecer a Visão 2035</a>
     </div>
   </div>
 </section>
