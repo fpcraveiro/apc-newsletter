@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- EM PREPARAÇÃO: apagar a linha seguinte no dia do lançamento -->
+<meta name="robots" content="noindex, nofollow">
+<title>Newsletter ASHRAE Portugal Chapter · N.º 04 · Dezembro 2026</title>
+<meta name="description" content="Newsletter do ASHRAE Portugal Chapter, N.º 04, dezembro de 2026: mensagem do Presidente, World Ventilation Day, Student Branch do Porto, agenda, programa DL da Region XIV, Vision 2035 e patrocinadores.">
+<meta property="og:title" content="Newsletter ASHRAE Portugal Chapter · Dezembro 2026">
+<meta property="og:description" content="Mensagem do Presidente, World Ventilation Day e a agenda do início de 2027.">
+<meta property="og:type" content="article">
+<!-- og:url e og:image: acrescentar quando o endereço do GitHub Pages estiver definido -->
+<style>
+  :root{
+    --blue:#06559c; --blue-dark:#043f74; --cyan:#13a8d3; --green:#6bc72a;
+    --sky:#f2f7fb; --sky-2:#e3eef7; --side:#eef3f6;
+    --ink:#1d2b36; --muted:#5d6b77; --line:#d8e3ec;
+    --radius:10px; --max:1080px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.65;font-size:17px}
+  img{max-width:100%;display:block}
+  a{color:var(--blue)}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  .tri{display:flex;height:5px}
+  .tri i{display:block}
+  .tri i:nth-child(1){flex:6;background:var(--blue)}
+  .tri i:nth-child(2){flex:2.5;background:var(--cyan)}
+  .tri i:nth-child(3){flex:1.5;background:var(--green)}
+
+  /* Cabeçalho (como a capa do Canva: fundo branco, logótipo à esquerda) */
+  .masthead{padding:34px 0 30px}
+  .masthead .wrap{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:end}
+  .masthead .logo img{width:250px}
+  .masthead .issue{text-align:right;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);font-weight:700;line-height:1.9}
+  .masthead .issue b{color:var(--blue)}
+  .hero{padding-top:6px;padding-bottom:26px}
+  .hero h1{font-size:64px;line-height:1.02;margin:0 0 10px;color:var(--blue);font-weight:700;letter-spacing:-.015em}
+  .hero p{margin:0 0 22px;font-size:19px;color:var(--muted)}
+
+  /* Navegação */
+  .toc{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 2px 10px rgba(0,40,70,.05)}
+  .toc .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+  .toc a{white-space:nowrap;text-decoration:none;font-size:14px;font-weight:700;color:var(--blue);padding:7px 14px;border-radius:999px;background:var(--sky)}
+  .toc a:hover{background:var(--sky-2)}
+  .toc a b{color:var(--cyan);margin-right:6px}
+
+  /* Secções */
+  section{padding:60px 0;scroll-margin-top:60px}
+  section.alt{background:var(--sky)}
+  .eyebrow{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:0 0 4px}
+  .label{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--cyan);font-weight:700;margin:0 0 10px}
+  h2{font-size:44px;line-height:1.08;margin:0 0 10px;color:var(--blue);font-weight:700;letter-spacing:-.01em}
+  .sub{font-size:19px;color:var(--muted);margin:0 0 18px}
+  section .tri{margin:0 0 34px;max-width:100%}
+  h3{font-size:24px;line-height:1.25;color:var(--blue);margin:0 0 8px}
+  p{margin:0 0 14px}
+  .motto{font-weight:700;color:var(--blue);font-size:19px;margin-top:22px;padding-left:16px;border-left:4px solid var(--green)}
+  .two{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:start}
+  .photo{border-radius:var(--radius);overflow:hidden;background:var(--sky-2)}
+  .photo img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+  .cap{font-size:13px;color:var(--muted);margin-top:8px}
+  .btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:14px;padding:13px 26px;border-radius:999px}
+  .btn:hover{background:var(--blue-dark)}
+  .btn.green{background:var(--green)}
+  .todo{display:inline;background:#fff3cd;color:#8a6100;border:1px dashed #d9a400;border-radius:4px;padding:0 5px;font-size:.92em}
+
+  /* 1. Mensagem do Presidente */
+  .pres{display:grid;grid-template-columns:1fr 300px;gap:48px;align-items:start}
+  .pres .who{font-size:28px;font-weight:700;color:var(--blue);margin:0}
+  .pres .role{font-size:13px;letter-spacing:.14em;color:var(--cyan);font-weight:700;margin:0 0 20px}
+  .pres .sign{margin-top:22px;font-weight:700;color:var(--blue)}
+  .pres .sign span{display:block;font-weight:400;color:var(--muted);font-size:15px}
+  .side{background:var(--side);border-radius:var(--radius);padding:22px;position:sticky;top:76px}
+  .side img.pp{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:8px;margin-bottom:18px}
+  .side h4{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--ink);margin:0 0 10px}
+  .side ol{list-style:none;margin:0;padding:0}
+  .side li{border-top:1px solid #d6e0e7}
+  .side li a{display:flex;gap:10px;padding:9px 0;text-decoration:none;color:var(--ink);font-size:15px;line-height:1.35}
+  .side li a b{color:var(--blue);font-size:18px;min-width:26px}
+  .side li a:hover{color:var(--blue)}
+  .side .contact{display:flex;gap:10px;margin-top:16px}
+  .side .contact a{flex:1;text-align:center;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;text-decoration:none;background:#fff;border:1px solid var(--line);border-right:3px solid var(--cyan);border-radius:6px;padding:10px 6px;color:var(--muted)}
+
+  /* 4. Agenda */
+  .events{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .ev{background:#fff;border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:var(--radius);padding:18px 20px 20px;display:flex;flex-direction:column}
+  .ev.ch{border-top-color:var(--green)}
+  .ev .d{font-size:30px;font-weight:700;color:var(--blue);line-height:1}
+  .ev .d small{font-size:14px;letter-spacing:.16em;text-transform:uppercase;margin-left:4px}
+  .ev .k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:12px 0 4px}
+  .ev .n{font-weight:700;font-size:18px;line-height:1.3}
+  .ev .t{font-size:15px;line-height:1.45;margin-top:4px;color:var(--ink)}
+  .ev .w{font-size:14px;color:var(--muted);margin-top:8px}
+  .ev a{margin-top:auto;padding-top:12px;font-weight:700;font-size:14px;text-decoration:none}
+  .legend{font-size:14px;color:var(--muted);margin-top:18px}
+  .legend i{display:inline-block;width:14px;height:4px;vertical-align:middle;margin:0 6px 0 14px}
+
+  /* 5. Region XIV */
+  .stats{display:flex;background:#fff;border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:var(--radius);margin:28px 0 30px;overflow:hidden}
+  .stat{flex:1;display:flex;align-items:center;justify-content:center;gap:12px;padding:14px 16px}
+  .stat+.stat{border-left:1px solid var(--line)}
+  .stat b{font-size:38px;line-height:1;color:var(--blue);font-weight:700}
+  .stat span{font-size:12px;line-height:1.3;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .lecturers{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .lect{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;display:flex;gap:14px;align-items:flex-start}
+  .lect img{width:64px;height:64px;border-radius:50%;flex:0 0 64px;object-fit:cover;box-shadow:0 0 0 1px var(--line)}
+  .lect .date{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--green);font-weight:700}
+  .lect .date span{display:block;color:var(--muted);letter-spacing:.1em}
+  .lect .name{font-weight:700;font-size:17px;line-height:1.3}
+  .lect .talk{font-size:14px;line-height:1.4;margin-top:4px}
+  .lect a{display:inline-block;margin-top:6px;font-size:13px;font-weight:700;text-decoration:none}
+  .note{margin:24px 0 0;padding:14px 18px;background:#fff;border-left:4px solid var(--green);border-radius:8px;font-size:16px}
+
+  /* 6. Society news */
+  .areas{list-style:none;margin:6px 0 18px;padding:0;counter-reset:a}
+  .areas li{counter-increment:a;display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+  .areas li::before{content:counter(a,decimal-leading-zero);font-weight:700;color:var(--cyan);min-width:28px}
+  .areas li span{display:block;font-size:14px;color:var(--muted);font-style:italic}
+  .v35{display:flex;align-items:center;justify-content:center;background:#fff;border-radius:var(--radius);padding:24px;border:1px solid var(--line)}
+  .v35 img{width:100%;max-width:440px;height:auto}
+
+  /* 7. Patrocinadores */
+  .logos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:8px 0 34px}
+  .logos div{background:#fff;border:1px solid var(--line);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;padding:10px}
+  .logos img{width:100%;max-width:240px;height:auto}
+  .thanks{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:stretch}
+  .thanks .txt{background:var(--sky);border-radius:var(--radius);padding:26px 28px}
+  .thanks .txt h3{margin-bottom:12px}
+  .join{background:var(--blue);color:#fff;border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;justify-content:center}
+  .join .label{color:#bfe0f5}
+  .join h3{color:#fff;font-size:26px}
+  .join a.btn{align-self:flex-start;margin-top:8px}
+
+  footer{background:var(--blue-dark);color:#cfe0ef;padding:40px 0 34px;font-size:15px}
+  footer .top{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+  footer a{color:#fff}
+  footer img.lg{width:200px}
+  footer .icons{display:flex;gap:12px;margin:10px 0 12px}
+  footer a.ic{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;border:1.2px solid rgba(255,255,255,.55);color:#fff}
+  footer a.ic:hover{background:rgba(255,255,255,.14);border-color:#fff}
+  footer a.ic svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  footer .disc{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.18);font-size:12.5px;line-height:1.55;color:#a9c3da}
+
+  @media (max-width:900px){
+    .pres{grid-template-columns:1fr}
+    .side{position:static}
+    .side img.pp{max-width:220px}
+    .events,.lecturers{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:820px){
+    body{font-size:16px}
+    .masthead .wrap{grid-template-columns:1fr;gap:16px}
+    .masthead .issue{text-align:left}
+    .masthead .logo img{width:200px}
+    .hero h1{font-size:44px}
+    h2{font-size:32px}
+    .two,.thanks{grid-template-columns:1fr}
+  }
+  @media (max-width:600px){
+    .hero h1{font-size:38px}
+    h2{font-size:27px}
+    section{padding:44px 0}
+    .events,.lecturers{grid-template-columns:1fr}
+    .logos{grid-template-columns:1fr 1fr}
+    .stat{gap:8px;padding:12px 6px}
+    .stat b{font-size:28px}
+    .stat span{font-size:10px;letter-spacing:.08em}
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap">
+    <a class="logo" href="https://sites.google.com/view/ashraeportugalchapter/home" target="_blank" rel="noopener"><img src="img/logo-apc.png" width="250" height="93" alt="ASHRAE Portugal Chapter"></a>
+    <div class="issue">Newsletter do Chapter<br><b>Dezembro 2026</b> &nbsp;/&nbsp; N.º 04</div>
+  </div>
+</header>
+<div class="wrap hero">
+  <h1>Newsletter.</h1>
+  <p>Partilhar conhecimento, aproximar pessoas e reforçar a presença da ASHRAE em Portugal.</p>
+  <div class="tri" aria-hidden="true"><i></i><i></i><i></i></div>
+</div>
+
+<nav class="toc" aria-label="Nesta edição">
+  <div class="wrap">
+    <a href="#mensagem-presidente"><b>01</b>Mensagem do Presidente</a>
+    <a href="#world-ventilation-day"><b>02</b>World Ventilation Day</a>
+    <a href="#student-branch"><b>03</b>Student Branch</a>
+    <a href="#agenda"><b>04</b>Agenda</a>
+    <a href="#region-xiv"><b>05</b>Region XIV em ação</a>
+    <a href="#society-news"><b>06</b>ASHRAE Society news</a>
+    <a href="#patrocinadores"><b>07</b>Patrocinadores</a>
+  </div>
+</nav>
+
+<main>
+
+<!-- 01 MENSAGEM DO PRESIDENTE ============================================= -->
+<section id="mensagem-presidente">
+  <div class="wrap">
+    <p class="label">Mensagem do Presidente</p>
+    <h2>Mensagem do presidente.</h2>
+    <p class="sub">Um percurso de colaboração, conhecimento e crescimento.</p>
+    <div class="tri" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="pres">
+      <div>
+        <p class="who">Alfredo Oliveira</p>
+        <p class="role">PRESIDENTE DO ASHRAE PORTUGAL CHAPTER</p>
+        <p>À medida que nos aproximamos do final de 2026, é com enorme satisfação que partilhamos mais uma edição da nossa newsletter, refletindo o dinamismo, o compromisso e o espírito de colaboração que caracterizam a nossa comunidade.</p>
+        <p>Ao longo deste ano, continuámos a promover a partilha de conhecimento técnico e científico, a aproximação entre a academia e a indústria, o desenvolvimento dos jovens profissionais e o reforço da presença da ASHRAE em Portugal.</p>
+        <p>Num ano marcado por importantes iniciativas, destacamos a visita de Bill McQuade a Portugal e a realização de eventos técnicos que proporcionaram excelentes oportunidades de aprendizagem, debate e networking.</p>
+        <p>Os desafios associados à descarbonização dos edifícios, à eficiência energética, à qualidade do ar interior e à sustentabilidade reforçam a importância do papel da ASHRAE e da nossa responsabilidade enquanto profissionais do setor.</p>
+        <p>Quero expressar o meu agradecimento a todos os membros, elementos do Board of Governors, voluntários, patrocinadores e parceiros institucionais que, com a sua dedicação e entusiasmo, contribuem para o crescimento e sucesso do nosso Chapter.</p>
+        <p>Encaramos 2027 com confiança e ambição, determinados a continuar a construir uma comunidade cada vez mais participativa, inclusiva e ligada aos desafios do futuro.</p>
+        <p>Em nome do ASHRAE Portugal Chapter, desejo a todos e às vossas famílias um Feliz Natal e um excelente Ano Novo, repleto de saúde, realizações e novas oportunidades.</p>
+        <p class="motto">Juntos, continuamos a construir o futuro do nosso setor.</p>
+        <p class="sign">Alfredo Oliveira<span>Presidente do ASHRAE Portugal Chapter</span></p>
+      </div>
+      <aside class="side">
+        <img class="pp" src="img/presidente-alfredo-oliveira.jpg" width="251" height="251" alt="Alfredo Oliveira, Presidente do ASHRAE Portugal Chapter">
+        <h4>Nesta edição</h4>
+        <ol>
+          <li><a href="#mensagem-presidente"><b>01</b>Mensagem do Presidente</a></li>
+          <li><a href="#world-ventilation-day"><b>02</b>World Ventilation Day</a></li>
+          <li><a href="#student-branch"><b>03</b>A engenharia para além da sala de aula</a></li>
+          <li><a href="#agenda"><b>04</b>Reserve na agenda</a></li>
+          <li><a href="#region-xiv"><b>05</b>ASHRAE Region XIV em ação</a></li>
+          <li><a href="#society-news"><b>06</b>ASHRAE Society news</a></li>
+          <li><a href="#patrocinadores"><b>07</b>Patrocinadores</a></li>
+        </ol>
+        <div class="contact">
+          <a href="mailto:ashraeportugalchapter@gmail.com">Contacte-nos<br>por e-mail</a>
+          <a href="https://www.linkedin.com/in/ashrae-portugal-chapter-275a78246/" target="_blank" rel="noopener">Siga-nos<br>no LinkedIn</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- 02 WORLD VENTILATION DAY ============================================== -->
+<section id="world-ventilation-day" class="alt">
+  <div class="wrap">
+    <p class="eyebrow">Vida do Chapter · Atividades &amp; comunidade</p>
+    <p class="label">Ventilação · Saúde · Sustentabilidade</p>
+    <h2>World Ventilation Day.</h2>
+    <p class="sub">Onde a saúde, a energia e a engenharia se encontram.</p>
+    <div class="tri" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="two">
+      <div>
+        <p>No passado dia 12 de novembro, o SANA Malhoa Hotel, em Lisboa, acolheu a conferência internacional «World Ventilation Day and the Effective Integration between Indoor Air Quality and Energy Efficiency in Buildings», promovida no âmbito das celebrações do Dia Mundial da Ventilação.</p>
+        <p>A iniciativa, que contou com a colaboração do ASHRAE Portugal Chapter, da APIRAC e da Especialização em Climatização e Refrigeração da Ordem dos Engenheiros, reuniu especialistas nacionais e internacionais, profissionais do setor e representantes de diferentes instituições.</p>
+        <p>Ao longo do dia, foram abordados os desafios associados à integração da qualidade do ar interior e da eficiência energética nos edifícios, destacando o papel fundamental da ventilação na saúde, no conforto e na sustentabilidade do ambiente construído.</p>
+        <p>Um dos grandes destaques desta edição foi a participação de Bill McQuade, Past-President da ASHRAE (2025–2026), que trouxe uma perspetiva internacional ao debate.</p>
+        <p>Esta iniciativa reforça o compromisso do ASHRAE Portugal Chapter com a divulgação do conhecimento técnico e científico, a cooperação institucional e a promoção de boas práticas no setor da climatização e ventilação.</p>
+        <p>Agradecemos a todos os oradores, participantes, parceiros e patrocinadores que contribuíram para o sucesso deste evento.</p>
+        <p class="motto">Porque respirar ar de qualidade não deve ser um privilégio, mas uma prioridade.</p>
+      </div>
+      <div>
+        <div class="photo"><img src="img/world-ventilation-day.jpg" width="600" height="400" alt="Conferência World Ventilation Day 2026, no SANA Malhoa Hotel, em Lisboa" loading="lazy"></div>
+        <p class="cap">Lisboa, 12 de novembro de 2026.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 STUDENT BRANCH ===================================================== -->
+<section id="student-branch">
+  <div class="wrap">
+    <p class="eyebrow">Vida do Chapter · Atividades &amp; comunidade</p>
+    <p class="label">Partilhar · Aprender · Participar</p>
+    <h2>A engenharia para além da sala de aula.</h2>
+    <p class="sub">Student Branch do Porto promove visita técnica ao Aeroporto Francisco Sá Carneiro.</p>
+    <div class="tri" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="two">
+      <div>
+        <div class="photo"><img src="img/porto-airport-visit-photo.jpg" width="900" height="600" alt="Estudantes do ASHRAE Student Branch do Porto, com coletes refletores, na visita técnica ao Aeroporto Francisco Sá Carneiro" loading="lazy"></div>
+        <p class="cap">Porto, 26 de novembro de 2026.</p>
+      </div>
+      <div>
+        <p>No passado dia 26 de novembro, o ASHRAE Student Branch do Porto realizou uma visita técnica ao Aeroporto Francisco Sá Carneiro, proporcionando aos estudantes uma oportunidade de aproximação à realidade profissional da engenharia.</p>
+        <p>A visita permitiu estabelecer uma ligação entre os conhecimentos adquiridos em contexto académico e os desafios técnicos associados à operação de uma infraestrutura aeroportuária de elevada complexidade.</p>
+        <p>Esta iniciativa enquadra-se na missão da ASHRAE de promover a formação e o desenvolvimento das novas gerações de engenheiros, incentivando a partilha de conhecimento, a aprendizagem em contexto real e a aproximação entre a academia e a indústria.</p>
+        <p>O ASHRAE Portugal Chapter felicita o Student Branch do Porto pela iniciativa e agradece à equipa do Aeroporto Francisco Sá Carneiro pela disponibilidade e acolhimento.</p>
+        <p class="motto">Formar hoje os engenheiros de amanhã.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 AGENDA ============================================================= -->
+<section id="agenda" class="alt">
+  <div class="wrap">
+    <p class="label">Reserve na agenda</p>
+    <h2>Conhecimento sem fronteiras.</h2>
+    <p class="sub">As próximas sessões, de janeiro a abril de 2027.</p>
+    <div class="tri" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="events">
+      <div class="ev"><div class="d">12<small>jan</small></div><div class="k">ASHRAE Distinguished Lecturer · online</div><div class="n">Doug Cochrane</div><div class="t">Heat Pumps – Industrial Refrigeration &amp; HVAC</div><div class="w">17:00 (hora de Lisboa)</div><a href="https://www.ashraeregionxiv.org/event/heat-pumps-industrial-refrigeration-hvac/" target="_blank" rel="noopener">+ info →</a></div>
+      <div class="ev"><div class="d">18<small>fev</small></div><div class="k">ASHRAE Distinguished Lecturer · online</div><div class="n">Mick Schwedler</div><div class="t">High Performance Chilled Water Systems</div><div class="w">17:00 (hora de Lisboa)</div><a href="https://www.ashraeregionxiv.org/event/high-performance-chilled-water-systems/" target="_blank" rel="noopener">+ info →</a></div>
+      <div class="ev ch"><div class="d">25 e 26<small>fev</small></div><div class="k">Skillsafe EU · presencial</div><div class="n">Miranda Groot Zwaaftink</div><div class="t">Sessões Skillsafe EU no Porto (25/02) e em Lisboa (26/02)</div><div class="w">18:00 · Porto: <span class="todo">[local a confirmar]</span> · Lisboa: Ordem dos Engenheiros</div><a href="#agenda"><span class="todo">[+ info: link a definir]</span></a></div>
+      <div class="ev"><div class="d">11<small>mar</small></div><div class="k">ASHRAE Distinguished Lecturer · online</div><div class="n">Bill McQuade</div><div class="t">Thermal Comfort</div><div class="w">17:00 (hora de Lisboa)</div><a href="https://www.ashraeregionxiv.org/event/thermal-comfort-by-bill-mcquade/" target="_blank" rel="noopener">+ info →</a></div>
+      <div class="ev"><div class="d">22<small>abr</small></div><div class="k">ASHRAE Distinguished Lecturer · online</div><div class="n">Brian Hafendorfer</div><div class="t">Refrigeration Systems vs Mechanical Systems: What’s the Difference?</div><div class="w">17:00 (hora de Lisboa)</div><a href="https://www.ashraeregionxiv.org/event/refrigeration-systems-vs-mechanical-systems-whats-the-difference/" target="_blank" rel="noopener">+ info →</a></div>
+    </div>
+    <p class="legend"><i style="background:var(--blue)"></i>ASHRAE Region XIV (online) <i style="background:var(--green)"></i>ASHRAE Portugal Chapter</p>
+  </div>
+</section>
+
+<!-- 05 REGION XIV EM AÇÃO ================================================= -->
+<section id="region-xiv">
+  <div class="wrap">
+    <p class="eyebrow">Portugal Chapter · Inovação &amp; participação</p>
+    <p class="label">Conhecimento · Formação · Cooperação</p>
+    <h2>ASHRAE Region XIV em ação.</h2>
+    <p class="sub">Seis palestras, seis oportunidades de aprender com especialistas internacionais.</p>
+    <div class="tri" aria-hidden="true"><i></i><i></i><i></i></div>
+    <h3>Conhecimento sem fronteiras.</h3>
+    <p>Entre janeiro e junho de 2027, a ASHRAE Region XIV irá promover um ciclo de seis palestras técnicas, integrado no programa ASHRAE Distinguished Lecturer (DL).</p>
+    <p>Esta iniciativa pretende proporcionar aos membros dos diferentes Chapters e Sections da Região a oportunidade de contactar com especialistas de reconhecido prestígio internacional, aprofundar conhecimentos técnicos e acompanhar as principais tendências e desafios do setor da climatização e refrigeração.</p>
+    <p>O ciclo de palestras visa igualmente reforçar a cooperação entre os Chapters, promover a formação contínua e incentivar a partilha de conhecimento e experiências à escala regional.</p>
+    <p>O ASHRAE Portugal Chapter convida todos os seus membros a participar nesta iniciativa, aproveitando as oportunidades de aprendizagem proporcionadas pela comunidade internacional da ASHRAE.</p>
+
+    <div class="stats">
+      <div class="stat"><b>6</b><span>Palestras</span></div>
+      <div class="stat"><b>6</b><span>Sessões<br>online</span></div>
+      <div class="stat"><b>6</b><span>Meses</span></div>
+    </div>
+
+    <div class="lecturers">
+      <div class="lect"><img src="img/dl-doug-cochrane-v2.jpg" width="64" height="64" alt="Doug Cochrane"><div><div class="date">12 janeiro 2027<span>17:00 Lisboa</span></div><div class="name">Doug Cochrane</div><div class="talk">Heat Pumps – Industrial Refrigeration &amp; HVAC</div><a href="https://www.ashraeregionxiv.org/event/heat-pumps-industrial-refrigeration-hvac/" target="_blank" rel="noopener">Detalhes e inscrição →</a></div></div>
+      <div class="lect"><img src="img/dl-mick-schwedler.jpg" width="64" height="64" alt="Mick Schwedler"><div><div class="date">18 fevereiro 2027<span>17:00 Lisboa</span></div><div class="name">Mick Schwedler</div><div class="talk">High Performance Chilled Water Systems</div><a href="https://www.ashraeregionxiv.org/event/high-performance-chilled-water-systems/" target="_blank" rel="noopener">Detalhes e inscrição →</a></div></div>
+      <div class="lect"><img src="img/dl-bill-mcquade.jpg" width="64" height="64" alt="Bill McQuade"><div><div class="date">11 março 2027<span>17:00 Lisboa</span></div><div class="name">Bill McQuade</div><div class="talk">Thermal Comfort</div><a href="https://www.ashraeregionxiv.org/event/thermal-comfort-by-bill-mcquade/" target="_blank" rel="noopener">Detalhes e inscrição →</a></div></div>
+      <div class="lect"><img src="img/dl-brian-hafendorfer.jpg" width="64" height="64" alt="Brian Hafendorfer"><div><div class="date">22 abril 2027<span>17:00 Lisboa</span></div><div class="name">Brian Hafendorfer</div><div class="talk">Refrigeration Systems vs Mechanical Systems: What’s the Difference?</div><a href="https://www.ashraeregionxiv.org/event/refrigeration-systems-vs-mechanical-systems-whats-the-difference/" target="_blank" rel="noopener">Detalhes e inscrição →</a></div></div>
+      <div class="lect"><img src="img/dl-rajinder-singh.jpg" width="64" height="64" alt="Rajinder Singh"><div><div class="date">20 maio 2027<span>17:00 Lisboa</span></div><div class="name">Rajinder Singh</div><div class="talk">Drycoolers – Process Cooling &amp; HVAC</div><a href="https://www.ashraeregionxiv.org/event/drycoolers-process-cooling-hvac/" target="_blank" rel="noopener">Detalhes e inscrição →</a></div></div>
+      <div class="lect"><img src="img/dl-triantafyllos-triantafyllopoulos-v2.jpg" width="64" height="64" alt="Alkis Triantafyllopoulos"><div><div class="date">24 junho 2027<span>17:00 Lisboa</span></div><div class="name">Alkis Triantafyllopoulos</div><div class="talk">Buildings Internal Air Quality – AHUs</div><a href="https://www.ashraeregionxiv.org/event/buildings-internal-air-quality-ahus/" target="_blank" rel="noopener">Detalhes e inscrição →</a></div></div>
+    </div>
+    <p class="note"><b>Como se inscrever:</b> as inscrições para cada sessão abrem cerca de 15 dias antes, e todos os membros recebem por e-mail o convite da ASHRAE Region XIV.</p>
+    <p class="motto">Uma região. Seis palestras. Um compromisso comum com a excelência técnica.</p>
+  </div>
+</section>
+
+<!-- 06 SOCIETY NEWS ======================================================= -->
+<section id="society-news" class="alt">
+  <div class="wrap">
+    <p class="eyebrow">Portugal Chapter · Inovação &amp; participação</p>
+    <p class="label">Visão · Estratégia · Futuro</p>
+    <h2>ASHRAE Society news.</h2>
+    <p class="sub">Uma visão global para os desafios do futuro.</p>
+    <div class="tri" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="two">
+      <div>
+        <h3>A engenharia de amanhã.</h3>
+        <p>Como será o ambiente construído em 2035? E qual será o papel da engenharia na sua transformação?</p>
+        <p>A ASHRAE Vision 2035 estabelece uma visão de longo prazo para a organização, orientando os seus planos estratégicos e contribuindo para a concretização da sua missão. Esta visão assenta em cinco áreas fundamentais:</p>
+        <ol class="areas">
+          <li><div>Desenvolvimento regenerativo<span>Regenerative Development</span></div></li>
+          <li><div>Conceção centrada nas pessoas e na equidade<span>Human-Centered and Equitable Design</span></div></li>
+          <li><div>Ciclo de vida inteligente dos edifícios<span>Intelligent Building Lifecycle</span></div></li>
+          <li><div>Ambiente construído de baixo carbono e circular<span>Low Carbon and Circular Built Environments</span></div></li>
+          <li><div>Ambientes personalizados e resilientes<span>Personalized and Resilient Environments</span></div></li>
+        </ol>
+        <p>Estes cinco eixos convidam-nos a refletir sobre o futuro da engenharia e sobre a nossa responsabilidade enquanto profissionais na transformação do ambiente construído.</p>
+        <p>O ASHRAE Portugal Chapter convida todos os seus membros a conhecerem esta visão e a refletirem sobre o seu contributo para a construção desse futuro.</p>
+        <p class="motto">O futuro do ambiente construído começa hoje.</p>
+        <a class="btn" href="https://www.ashrae.org/about/mission-and-vision/vision-2035" target="_blank" rel="noopener">Conhecer a Vision 2035</a>
+      </div>
+      <a class="v35" href="https://www.ashrae.org/about/mission-and-vision/vision-2035" target="_blank" rel="noopener"><img src="img/vision-2035-circulo-v2.png" width="600" height="600" alt="ASHRAE Vision 2035: as cinco áreas fundamentais" loading="lazy"></a>
+    </div>
+  </div>
+</section>
+
+<!-- 07 PATROCINADORES ===================================================== -->
+<section id="patrocinadores">
+  <div class="wrap">
+    <p class="eyebrow">Portugal Chapter · Patrocinadores</p>
+    <p class="label">Parcerias · Comunidade · Conhecimento</p>
+    <h2>Os nossos patrocinadores.</h2>
+    <p class="sub">O apoio que nos permite partilhar conhecimento e fazer crescer a nossa comunidade.</p>
+    <div class="tri" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="logos">
+      <div><img src="img/patrocinador-baxi.png" width="240" height="120" alt="BAXI"></div>
+      <div><img src="img/patrocinador-geoterme-delta-controls.png" width="240" height="120" alt="Geoterme / Delta Controls"></div>
+      <div><img src="img/patrocinador-carrier.png" width="240" height="120" alt="Carrier"></div>
+      <div><img src="img/patrocinador-rehau.png" width="240" height="120" alt="REHAU"></div>
+      <div><img src="img/patrocinador-eurofred.png" width="240" height="120" alt="Eurofred"></div>
+      <div><img src="img/patrocinador-termomat.png" width="240" height="120" alt="Termomat"></div>
+      <div><img src="img/patrocinador-caleffi.png" width="240" height="120" alt="Caleffi"></div>
+      <div><img src="img/patrocinador-hiperfrio.png" width="240" height="120" alt="Hiperfrio"></div>
+      <div><img src="img/patrocinador-evac.png" width="240" height="120" alt="EVAC"></div>
+    </div>
+    <div class="thanks">
+      <div class="txt">
+        <p class="label">Obrigado pelo apoio</p>
+        <h3>Juntos, damos mais força à nossa comunidade!</h3>
+        <p>Aos nossos patrocinadores, o nosso sincero obrigado pela confiança e pelo compromisso com o ASHRAE Portugal Chapter. O vosso apoio ajuda-nos a criar oportunidades de aprendizagem, a aproximar profissionais e a partilhar conhecimento que faz a diferença na engenharia e na qualidade dos edifícios. Por detrás de cada logótipo estão pessoas e organizações que acreditam nesta missão e contribuem para a tornar possível.</p>
+        <p style="margin:0">É com orgulho e gratidão que vos reconhecemos como parte da nossa comunidade e do caminho que construímos em conjunto.</p>
+      </div>
+      <div class="join">
+        <p class="label">Seja patrocinador</p>
+        <h3>Quer juntar-se a nós e ser patrocinador do Chapter?</h3>
+        <p>Fale connosco: teremos todo o gosto em apresentar-lhe as modalidades de patrocínio para 2026–2027.</p>
+        <a class="btn green" href="mailto:ashraeportugalchapter@gmail.com?subject=Patroc%C3%ADnio%20ASHRAE%20Portugal%20Chapter">Contacte-nos</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <img class="lg" src="img/logo-apc-branco.png" width="200" height="75" alt="ASHRAE Portugal Chapter">
+      <div>
+        <b>Acompanhe o Chapter</b>
+        <div class="icons"><a class="ic" href="https://sites.google.com/view/ashraeportugalchapter/home" aria-label="Site do ASHRAE Portugal Chapter" title="Site do Chapter" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M4.6 7.5h14.8M4.6 16.5h14.8"/></svg></a><a class="ic" href="mailto:ashraeportugalchapter@gmail.com" aria-label="Enviar e-mail ao Chapter" title="E-mail"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></a><a class="ic" href="https://www.linkedin.com/in/ashrae-portugal-chapter-275a78246/" target="_blank" rel="noopener" aria-label="ASHRAE Portugal Chapter no LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5v6M8 7.6v.1M11.5 16.5v-6M11.5 13c0-1.6 1-2.6 2.4-2.6s2.1 1 2.1 2.6v3.5"/></svg></a></div>
+        <a href="https://sites.google.com/view/ashraeportugalchapter/home/newsletter" target="_blank" rel="noopener">Todas as edições da newsletter</a> &nbsp;·&nbsp; <a href="https://sites.google.com/view/ashraeportugalchapter/home/newsletter-subscription-form" target="_blank" rel="noopener">Subscrever</a>
+      </div>
+    </div>
+    <p class="disc">Esta newsletter é editada pelo ASHRAE Portugal Chapter e não representa posições oficiais da ASHRAE nem a política da Society. Os Chapters da ASHRAE não podem agir em nome da Society e a informação aqui apresentada não foi revista pela Society.</p>
+  </div>
+</footer>
+
+</body>
+</html>
